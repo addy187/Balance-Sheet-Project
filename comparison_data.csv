@@ -1,0 +1,7 @@
+Company Name,cash,accounts_receivable,inventory,prepaid_expenses,property_plant_equipment,long_term_investments,accounts_payable,short_term_loans,deferred_revenue,long_term_debt,common_stock,retained_earnings
+Global Corp,55000,28000,22000,4500,160000,42000,26000,16000,11000,85000,105000,68500
+Local Biz Inc,40000,22000,15000,3000,130000,30000,20000,10000,7000,70000,80000,53000
+Company Name,cash,accounts_receivable,inventory,prepaid_expenses,property_plant_equipment,long_term_investments,accounts_payable,short_term_loans,deferred_revenue,long_term_debt,common_stock,retained_earnings
+Your Company,75000.0,45000.0,30000.0,8000.0,200000.0,60000.0,35000.0,20000.0,15000.0,100000.0,150000.0,98000.0
+Industry Average Co.,45000.0,25000.0,18000.0,4000.0,140000.0,35000.0,22000.0,12000.0,8000.0,75000.0,90000.0,60000.0
+Competitor XYZ,60000.0,35000.0,25000.0,6000.0,170000.0,50000.0,30000.0,20000.0,12000.0,90000.0,120000.0,74000.0
