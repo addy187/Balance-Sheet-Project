@@ -1,4 +1,4 @@
-# Balance Sheet Project
+# Balance sheet Project
 
 A Streamlit-based Financial Statement Analyzer built using Python.
 
